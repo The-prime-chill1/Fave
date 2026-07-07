@@ -1,0 +1,30 @@
+.fave-bounceCardsContainer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.fave-bounce-card {
+  position: absolute;
+  width: 150px;
+  aspect-ratio: 4 / 5;
+  border: 4px solid rgba(247, 236, 223, 0.85);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 18px 34px -14px rgba(0, 0, 0, 0.55);
+}
+
+.fave-bounce-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 560px) {
+  .fave-bounce-card {
+    width: 100px;
+  }
+}
